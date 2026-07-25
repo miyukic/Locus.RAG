@@ -1,0 +1,42 @@
+<svg viewBox="0 0 820 460" xmlns="http://www.w3.org/2000/svg" font-family="'Hiragino Sans','Yu Gothic',sans-serif">
+  <rect width="820" height="460" fill="#0d1117"/>
+  <text x="410" y="36" text-anchor="middle" fill="#e6edf3" font-size="19" font-weight="bold">現在のモジュール構成（非公開・整理中）</text>
+
+  <!-- Core: center -->
+  <rect x="310" y="190" width="200" height="90" rx="10" fill="#161b22" stroke="#e6edf3" stroke-width="2.5"/>
+  <text x="410" y="225" text-anchor="middle" fill="#e6edf3" font-size="14" font-weight="bold">Locus.Core</text>
+  <text x="410" y="248" text-anchor="middle" fill="#8b949e" font-size="11">埋め込み・検索・保存の</text>
+  <text x="410" y="264" text-anchor="middle" fill="#8b949e" font-size="11">共有ロジック</text>
+
+  <!-- CLI -->
+  <rect x="60" y="70" width="180" height="70" rx="10" fill="#161b22" stroke="#58a6ff" stroke-width="2"/>
+  <text x="150" y="100" text-anchor="middle" fill="#e6edf3" font-size="14">Locus.Cli</text>
+  <text x="150" y="122" text-anchor="middle" fill="#8b949e" font-size="11">search/ingest/context</text>
+
+  <!-- API -->
+  <rect x="580" y="70" width="180" height="70" rx="10" fill="#161b22" stroke="#f85149" stroke-width="2"/>
+  <text x="670" y="100" text-anchor="middle" fill="#e6edf3" font-size="14">Locus.Api</text>
+  <text x="670" y="122" text-anchor="middle" fill="#8b949e" font-size="11">REST + MCP</text>
+
+  <!-- Tests -->
+  <rect x="60" y="330" width="180" height="70" rx="10" fill="#161b22" stroke="#3fb950" stroke-width="2"/>
+  <text x="150" y="360" text-anchor="middle" fill="#e6edf3" font-size="14">Locus.Tests</text>
+  <text x="150" y="382" text-anchor="middle" fill="#8b949e" font-size="11">単体テスト</text>
+
+  <!-- benchmarks -->
+  <rect x="580" y="330" width="180" height="70" rx="10" fill="#161b22" stroke="#d29922" stroke-width="2"/>
+  <text x="670" y="357" text-anchor="middle" fill="#e6edf3" font-size="14">benchmarks/</text>
+  <text x="670" y="378" text-anchor="middle" fill="#d29922" font-size="11" font-weight="bold">個人データが混在★</text>
+  <text x="670" y="393" text-anchor="middle" fill="#8b949e" font-size="10">今回の見落としの原因</text>
+
+  <!-- arrows -->
+  <defs>
+    <marker id="mmArrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#8b949e"/></marker>
+  </defs>
+  <path d="M240,120 L330,210" stroke="#58a6ff" stroke-width="1.5" fill="none" marker-end="url(#mmArrow)"/>
+  <path d="M580,120 L490,210" stroke="#f85149" stroke-width="1.5" fill="none" marker-end="url(#mmArrow)"/>
+  <path d="M240,350 L330,270" stroke="#3fb950" stroke-width="1.5" fill="none" marker-end="url(#mmArrow)"/>
+  <path d="M580,350 L490,270" stroke="#d29922" stroke-width="1.5" fill="none" marker-end="url(#mmArrow)"/>
+
+  <text x="410" y="440" text-anchor="middle" fill="#8b949e" font-size="12">全部が一つのリポジトリに同居していたため、今回の個人データ混入を見落とした</text>
+</svg>
