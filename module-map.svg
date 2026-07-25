@@ -1,6 +1,6 @@
 <svg viewBox="0 0 820 460" xmlns="http://www.w3.org/2000/svg" font-family="'Hiragino Sans','Yu Gothic',sans-serif">
   <rect width="820" height="460" fill="#0d1117"/>
-  <text x="410" y="36" text-anchor="middle" fill="#e6edf3" font-size="19" font-weight="bold">現在のモジュール構成（非公開・整理中）</text>
+  <text x="410" y="36" text-anchor="middle" fill="#e6edf3" font-size="19" font-weight="bold">現在のモジュール構成</text>
 
   <!-- Core: center -->
   <rect x="310" y="190" width="200" height="90" rx="10" fill="#161b22" stroke="#e6edf3" stroke-width="2.5"/>
@@ -25,9 +25,8 @@
 
   <!-- benchmarks -->
   <rect x="580" y="330" width="180" height="70" rx="10" fill="#161b22" stroke="#d29922" stroke-width="2"/>
-  <text x="670" y="357" text-anchor="middle" fill="#e6edf3" font-size="14">benchmarks/</text>
-  <text x="670" y="378" text-anchor="middle" fill="#d29922" font-size="11" font-weight="bold">個人データが混在★</text>
-  <text x="670" y="393" text-anchor="middle" fill="#8b949e" font-size="10">今回の見落としの原因</text>
+  <text x="670" y="360" text-anchor="middle" fill="#e6edf3" font-size="14">benchmarks/</text>
+  <text x="670" y="382" text-anchor="middle" fill="#8b949e" font-size="11">検索精度の評価</text>
 
   <!-- arrows -->
   <defs>
@@ -38,5 +37,5 @@
   <path d="M240,350 L330,270" stroke="#3fb950" stroke-width="1.5" fill="none" marker-end="url(#mmArrow)"/>
   <path d="M580,350 L490,270" stroke="#d29922" stroke-width="1.5" fill="none" marker-end="url(#mmArrow)"/>
 
-  <text x="410" y="440" text-anchor="middle" fill="#8b949e" font-size="12">全部が一つのリポジトリに同居していたため、今回の個人データ混入を見落とした</text>
+  <text x="410" y="440" text-anchor="middle" fill="#8b949e" font-size="12">役割ごとに分かれているが、これまでは一つのリポジトリに同居していた</text>
 </svg>
